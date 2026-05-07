@@ -1,0 +1,18 @@
+
+button {
+  background-color: aqua;
+  width: 120px;
+  backdrop-filter: blur(8px);
+  border-radius: 24px;
+  border: none;
+  padding: 0.5rem 0.5rem;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 35px 50px rgba(7, 65, 119, 0.4);
+}
